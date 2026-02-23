@@ -1,0 +1,2 @@
+# inventaris
+website stok gudang
